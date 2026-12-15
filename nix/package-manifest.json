@@ -3,15 +3,15 @@
     "type": "github-release",
     "owner": "beeper",
     "repo": "cli",
-    "version": "0.6.5",
-    "tag": "v0.6.5",
-    "archive": "beeper-cli-0.6.5-linux-x64.tar.gz",
-    "url": "https://github.com/beeper/cli/releases/download/v0.6.5/beeper-cli-0.6.5-linux-x64.tar.gz",
-    "hash": "sha256-PduON2lo7js/zBl6xn4t9omYluSpWWkc8swlwoiBeH4="
+    "version": "0.6.6",
+    "tag": "v0.6.6",
+    "archive": "beeper-cli-0.6.6-linux-x64.tar.gz",
+    "url": "https://github.com/beeper/cli/releases/download/v0.6.6/beeper-cli-0.6.6-linux-x64.tar.gz",
+    "hash": "sha256-INFiBwj+io2kUsN/PMalJ0x5ATinjnxO50rUGlnZyf8="
   },
   "package": {
     "repo": "beeper-desktop-cli",
-    "version": "0.6.5"
+    "version": "0.6.6"
   },
   "binary": {
     "name": "beeper"
